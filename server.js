@@ -9,7 +9,7 @@ const taskRoutes = require('./routes/task.routes');
 const adminRoutes = require('./routes/admin.routes');
 const authMiddleware = require('./middleware/auth.middleware');
 
-dotenv.config();
+dotenv.config({ path: path.join(__dirname, '.env') });
 
 const app = express();
 const clientOrigin = process.env.CLIENT_URL || 'http://localhost:5173';
